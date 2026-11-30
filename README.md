@@ -1,5 +1,5 @@
 # luau-obfuscator-samples
-- luraph (v14.8-v15.1)
+- luraph (v14.1-v15.2; 16 external v15.2 sample references in [Luraph/V15.2/SOURCES.md](Luraph/V15.2/SOURCES.md))
 - moonsec (v2,v3)
 - promehteus (wearedevs)
 - ironbrew (ib1,V2,V3)
